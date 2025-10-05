@@ -1,16 +1,52 @@
 <!DOCTYPE html>
-<html>
-<head><title>Court Case Search</title></head>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Court Data Fetcher</title>
+  <link rel="stylesheet" href="static/style.css">
+  <style>
+    body { font-family: Arial; background: #f9f9f9; padding: 20px; }
+    h1 { text-align: center; }
+    form { max-width: 600px; margin: 0 auto; background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+    select, input { width: 100%; padding: 10px; margin: 10px 0; border-radius: 4px; border: 1px solid #ccc; }
+    button { padding: 12px; width: 100%; background: #4CAF50; color: white; border: none; border-radius: 4px; cursor: pointer; font-size: 16px; }
+    button:hover { background: #45a049; }
+    #captchaImg { display: block; margin: 10px 0; cursor: pointer; }
+    pre { max-width: 800px; margin: 20px auto; padding: 15px; background: #eef; border-radius: 6px; white-space: pre-wrap; word-wrap: break-word; }
+  </style>
+</head>
 <body>
-  <h1>Search Court Case</h1>
-  <form method="POST" action="/fetch">
-    <label>Case Type:</label>
-    <input type="text" name="case_type" required><br>
-    <label>Case Number:</label>
-    <input type="text" name="case_number" required><br>
-    <label>Filing Year:</label>
-    <input type="text" name="filing_year" required><br>
-    <button type="submit">Search</button>
-  </form>
+<h1>⚖️ Court Data Fetcher</h1>
+
+<form id="caseForm">
+  <label>State</label>
+  <select id="stateSelect" name="state"></select>
+
+  <label>District</label>
+  <select id="districtSelect" name="district"></select>
+
+  <label>Court Complex</label>
+  <select id="courtComplexSelect" name="court_complex"></select>
+
+  <label>Case Type</label>
+  <input type="text" name="case_type" placeholder="Criminal/Civil" required>
+
+  <label>Case Number</label>
+  <input type="text" name="case_number" placeholder="Enter Case Number" required>
+
+  <label>Filing Year</label>
+  <input type="text" name="filing_year" placeholder="2023" required>
+
+  <label>Captcha</label>
+  <input type="text" name="captcha" placeholder="Enter Captcha" required>
+  <img id="captchaImg" src="" alt="Captcha">
+
+  <button type="submit">Fetch Case Details</button>
+</form>
+
+<pre id="resultPre"></pre>
+
+<script src="static/script.js"></script>
 </body>
 </html>

@@ -1,0 +1,37 @@
+{
+    "case_info": {
+        "Case Number": "123",
+        "Case Type": "Civil",
+        "Court Complex": "Chittoor District Court",
+        "District": "Chittoor",
+        "Filing Year": "2023",
+        "State": "Andhra Pradesh",
+        "Petitioner": "John Doe",
+        "Respondent": "Jane Smith",
+        "Status": "Pending"
+    },
+    "acts": [
+        "Section 420 IPC",
+        "Section 120B IPC"
+    ],
+    "orders": [
+        {
+            "date": "2023-03-10",
+            "description": "Order passed for notice to respondent."
+        },
+        {
+            "date": "2023-05-15",
+            "description": "First hearing conducted."
+        }
+    ],
+    "process_history": [
+        {
+            "date": "2023-03-10",
+            "status": "Notice issued"
+        },
+        {
+            "date": "2023-05-15",
+            "status": "Hearing conducted"
+        }
+    ]
+}

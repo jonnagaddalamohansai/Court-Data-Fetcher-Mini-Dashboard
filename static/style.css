@@ -1,0 +1,45 @@
+/* static/style.css */
+:root {
+  --bg: #f4f6fb;
+  --card: #ffffff;
+  --primary: #2b6ef6;
+  --muted: #7b8493;
+  --accent: #1a73e8;
+}
+
+* { box-sizing: border-box; font-family: Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial; }
+body { margin:0; background: var(--bg); color:#12202b; padding:24px; }
+
+.container { max-width:980px; margin: 0 auto; }
+header { text-align:center; margin-bottom:14px; }
+h1 { margin: 8px 0; font-size:26px; }
+.subtitle { margin:0; color:var(--muted); }
+
+.card { background:var(--card); border-radius:12px; padding:20px; box-shadow: 0 6px 18px rgba(28,40,60,0.06); }
+
+.form-grid { display:grid; grid-template-columns: repeat(2, 1fr); gap:12px; align-items:end; }
+.form-row { display:flex; flex-direction:column; }
+.form-row label { font-size:13px; color:var(--muted); margin-bottom:6px; }
+.form-row input, .form-row select {
+  padding:10px 12px; border:1px solid #e6e9ef; border-radius:8px; font-size:14px;
+  background:#fff;
+}
+.form-row.fullwidth { grid-column: 1 / -1; display:flex; justify-content:flex-end; }
+button#submitBtn { background:var(--primary); color:#fff; border:none; padding:10px 18px; border-radius:10px; cursor:pointer; font-weight:600; }
+
+.captcha-row { display:flex; gap:12px; align-items:center; }
+.captcha-image-wrap { display:flex; gap:8px; align-items:center; }
+.captcha-image-wrap img { width:160px; height:56px; object-fit:cover; border-radius:6px; border:1px solid #e3e6ee; }
+#refreshCaptcha { background:#fff; border:1px solid #e3e6ee; padding:6px 8px; border-radius:8px; cursor:pointer; }
+
+.result-card { margin-top:18px; background:#f8fbff; padding:12px; border-radius:8px; }
+.result-card pre { white-space:pre-wrap; word-wrap:break-word; margin:0; font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, "Roboto Mono", monospace; color:#0b1630; }
+
+.toast { position: fixed; right: 20px; bottom: 20px; background: #1f2937; color:#fff; padding: 12px 16px; border-radius:8px; box-shadow: 0 8px 24px rgba(8,15,30,0.3); }
+.hidden { display:none; }
+
+@media (max-width:720px) {
+  .form-grid { grid-template-columns: 1fr; }
+  .form-row.fullwidth { justify-content:stretch; }
+  button#submitBtn { width:100%; }
+}
